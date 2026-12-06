@@ -1,6 +1,6 @@
 <h3 align="center">Hi there 👋</h3>
 
-📫 How to reach me: **osmansaifi30@gmail.com**
+📫 How to reach me: **Roodius79@proton.me**
 
 💬 **Join my Discord Server**
 
